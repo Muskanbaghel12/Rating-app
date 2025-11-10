@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { ReviewContext } from "../context/ReviewContext";
+import { ReviewContext } from "../Context/ReviewContext";
 import ReviewCard from "./ReviewCard";
 
 const ReviewList = () => {
